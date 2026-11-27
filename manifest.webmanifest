@@ -1,0 +1,16 @@
+{
+  "name": "IELTS Paraphrase Workbook",
+  "short_name": "IELTS Workbook",
+  "description": "100 ta mavzu bo'yicha IELTS paraphrase va C1 lug'at mashqlari. Internetsiz ham ishlaydi.",
+  "lang": "uz",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d3b66",
+  "theme_color": "#0d3b66",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
